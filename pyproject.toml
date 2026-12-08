@@ -1,13 +1,37 @@
 [project]
-name = "prog-grund"
-authors = [
-{name = "Kaspain", email = "kaspian-s@posteo.lu"},
-]
-description = "Labs from the cource"
+name = "edaa8x"
+version = "0.1.0"
+description = "Labs from the course"
 readme = "README.md"
-license = "MIT"
+requires-python = ">=3.14"
+dependencies = [
+  "tk>=0.1.0",
+]
+
+[[project.authors]]
+name = "Kaspain"
+email = "kaspian-s@posteo.lu"
+
 [project.urls]
 Repository = "https://github.com/kaspians/prog-grund.git"
 
-[tool.ty.environment]
-python-version = "3.14"
+[project.scripts]
+lab01 = "lab01:main"
+lab02 = "lab02:main"
+lab03 = "lab03:main"
+lab04 = "lab04:main"
+lab05 = "lab05:main"
+# lab05v2 = "lab05v2:main"
+lab06 = "lab06:main"
+lab07 = "lab07:main"
+lab08 = "lab08:main"
+lab09 = "lab09:main"
+lab10 = "lab10:main"
+# edaa8x = "edaa8x:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ty]
+environment = { python-version = "3.14" }

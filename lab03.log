@@ -1,0 +1,528 @@
+import _frozen_importlib # frozen
+import _imp # builtin
+import '_thread' # <class '_frozen_importlib.BuiltinImporter'>
+import '_warnings' # <class '_frozen_importlib.BuiltinImporter'>
+import '_weakref' # <class '_frozen_importlib.BuiltinImporter'>
+import '_io' # <class '_frozen_importlib.BuiltinImporter'>
+import 'marshal' # <class '_frozen_importlib.BuiltinImporter'>
+import 'posix' # <class '_frozen_importlib.BuiltinImporter'>
+import '_frozen_importlib_external' # <class '_frozen_importlib.FrozenImporter'>
+# installing zipimport hook
+import 'time' # <class '_frozen_importlib.BuiltinImporter'>
+import 'zipimport' # <class '_frozen_importlib.FrozenImporter'>
+# installed zipimport hook
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/__init__.cpython-314.pyc'
+import '_codecs' # <class '_frozen_importlib.BuiltinImporter'>
+import 'codecs' # <class '_frozen_importlib.FrozenImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/aliases.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/aliases.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/aliases.cpython-314.pyc'
+import 'encodings.aliases' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aadba0d0>
+import 'encodings' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aad352b0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/utf_8.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/utf_8.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/utf_8.cpython-314.pyc'
+import 'encodings.utf_8' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aadba210>
+import '_signal' # <class '_frozen_importlib.BuiltinImporter'>
+import '_abc' # <class '_frozen_importlib.BuiltinImporter'>
+import 'abc' # <class '_frozen_importlib.FrozenImporter'>
+import '_stat' # <class '_frozen_importlib.BuiltinImporter'>
+import 'stat' # <class '_frozen_importlib.FrozenImporter'>
+import '_collections_abc' # <class '_frozen_importlib.FrozenImporter'>
+import 'errno' # <class '_frozen_importlib.BuiltinImporter'>
+import 'genericpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'posixpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'os' # <class '_frozen_importlib.FrozenImporter'>
+import '_sitebuiltins' # <class '_frozen_importlib.FrozenImporter'>
+Processing global site-packages
+Adding directory: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages'
+Processing .pth file: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/_virtualenv.pth'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/utf_8_sig.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/utf_8_sig.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/encodings/__pycache__/utf_8_sig.cpython-314.pyc'
+import 'encodings.utf_8_sig' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aadbe190>
+# /home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/__pycache__/_virtualenv.cpython-314.pyc matches /home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/_virtualenv.py
+# code object from '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/__pycache__/_virtualenv.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/contextlib.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/contextlib.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/contextlib.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/collections/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/collections/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/collections/__pycache__/__init__.cpython-314.pyc'
+import 'itertools' # <class '_frozen_importlib.BuiltinImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/keyword.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/keyword.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/keyword.cpython-314.pyc'
+import 'keyword' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa9579b0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/operator.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/operator.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/operator.cpython-314.pyc'
+import '_operator' # <class '_frozen_importlib.BuiltinImporter'>
+import 'operator' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa94ea50>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/reprlib.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/reprlib.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/reprlib.cpython-314.pyc'
+import 'reprlib' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa9cca50>
+import '_collections' # <class '_frozen_importlib.BuiltinImporter'>
+import 'collections' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa957020>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/functools.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/functools.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/functools.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/types.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/types.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/types.cpython-314.pyc'
+import '_types' # <class '_frozen_importlib.BuiltinImporter'>
+import 'types' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa972c60>
+import '_functools' # <class '_frozen_importlib.BuiltinImporter'>
+import 'functools' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa971220>
+import 'contextlib' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa9743b0>
+import '_virtualenv' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aadbeea0>
+Processing .pth file: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/edaa8x.pth'
+Processing user site-packages
+Processing global site-packages
+Adding directory: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages'
+Processing .pth file: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/_virtualenv.pth'
+Processing .pth file: '/home/LibereCode/projects/code/python/edaa8x-labs/.devenv/state/venv/lib/python3.14/site-packages/edaa8x.pth'
+# code object from /nix/store/3a0433gslh44v57h63xyadzn88bn9b8h-sitecustomize.py/sitecustomize.py
+# could not create '/nix/store/3a0433gslh44v57h63xyadzn88bn9b8h-sitecustomize.py/__pycache__': OSError(30, 'Read-only file system')
+Adding directory: '/nix/store/i14h9myy2946p2hrqmg0w97a8kvxb94l-devenv-profile/lib/python3.14/site-packages'
+import 'sitecustomize' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa9390f0>
+import 'site' # <class '_frozen_importlib.FrozenImporter'>
+Python 3.14.7 (main, Aug  5 2026, 10:29:49) [GCC 15.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/__pycache__/__init__.cpython-314.pyc'
+import 'importlib' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa506f90>
+import 'importlib.machinery' # <class '_frozen_importlib.FrozenImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/__pycache__/_abc.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/_abc.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/importlib/__pycache__/_abc.cpython-314.pyc'
+import 'importlib._abc' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa53ba00>
+import 'importlib.util' # <class '_frozen_importlib.FrozenImporter'>
+import 'io' # <class '_frozen_importlib.FrozenImporter'>
+import 'runpy' # <class '_frozen_importlib.FrozenImporter'>
+# /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/__init__.cpython-314.pyc matches /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__init__.py
+# code object from '/home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/__init__.cpython-314.pyc'
+# /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/maze_walker.cpython-314.pyc matches /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/maze_walker.py
+# code object from '/home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/maze_walker.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/argparse.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/argparse.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/argparse.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/__init__.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/enum.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/enum.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/enum.cpython-314.pyc'
+import 'enum' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5119f0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_compiler.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/_compiler.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_compiler.cpython-314.pyc'
+import '_sre' # <class '_frozen_importlib.BuiltinImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_parser.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/_parser.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_parser.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_constants.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/_constants.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_constants.cpython-314.pyc'
+import 're._constants' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa52f150>
+import 're._parser' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa52e250>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_casefix.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/_casefix.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/re/__pycache__/_casefix.cpython-314.pyc'
+import 're._casefix' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa565ef0>
+import 're._compiler' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa9da840>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/copyreg.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/copyreg.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/copyreg.cpython-314.pyc'
+import 'copyreg' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5669e0>
+import 're' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa511d10>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/gettext.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/gettext.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/gettext.cpython-314.pyc'
+import 'gettext' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa50deb0>
+import 'argparse' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa549650>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/turtle.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/turtle.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/turtle.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/__init__.cpython-314.pyc'
+# extension module '_tkinter' loaded from '/nix/store/i14h9myy2946p2hrqmg0w97a8kvxb94l-devenv-profile/lib/python3.14/site-packages/_tkinter.cpython-314-x86_64-linux-gnu.so'
+# extension module '_tkinter' executed from '/nix/store/i14h9myy2946p2hrqmg0w97a8kvxb94l-devenv-profile/lib/python3.14/site-packages/_tkinter.cpython-314-x86_64-linux-gnu.so'
+import '_tkinter' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072aa571d30>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/constants.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/constants.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/constants.cpython-314.pyc'
+import 'tkinter.constants' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5c7bf0>
+import 'tkinter' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5c4fb0>
+# extension module 'math' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/math.cpython-314-x86_64-linux-gnu.so'
+# extension module 'math' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/math.cpython-314-x86_64-linux-gnu.so'
+import 'math' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072aa454cd0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/inspect.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/inspect.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/inspect.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/annotationlib.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/annotationlib.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/annotationlib.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/ast.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/ast.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/ast.cpython-314.pyc'
+import '_ast' # <class '_frozen_importlib.BuiltinImporter'>
+import 'ast' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa47c950>
+import 'annotationlib' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa42d4f0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/dis.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/dis.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/dis.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/opcode.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/opcode.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/opcode.cpython-314.pyc'
+import '_opcode' # <class '_frozen_importlib.BuiltinImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_opcode_metadata.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/_opcode_metadata.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_opcode_metadata.cpython-314.pyc'
+import '_opcode_metadata' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa4eb710>
+import 'opcode' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa4eb1d0>
+import 'dis' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa47e1b0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/linecache.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/linecache.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/linecache.cpython-314.pyc'
+import 'linecache' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c90290>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/tokenize.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tokenize.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/tokenize.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/token.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/token.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/token.cpython-314.pyc'
+import 'token' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c90b30>
+import '_tokenize' # <class '_frozen_importlib.BuiltinImporter'>
+import 'tokenize' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c90530>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/weakref.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/weakref.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/weakref.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_weakrefset.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/_weakrefset.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_weakrefset.cpython-314.pyc'
+import '_weakrefset' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c918b0>
+import 'weakref' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c906b0>
+import 'inspect' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa42f7d0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/__pycache__/__init__.cpython-314.pyc'
+import 'ntpath' # <class '_frozen_importlib.FrozenImporter'>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/glob.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/glob.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/glob.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/fnmatch.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/fnmatch.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/fnmatch.cpython-314.pyc'
+import 'fnmatch' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf1310>
+import 'glob' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9c92c30>
+import 'pwd' # <class '_frozen_importlib.BuiltinImporter'>
+# extension module 'grp' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/grp.cpython-314-x86_64-linux-gnu.so'
+# extension module 'grp' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/grp.cpython-314-x86_64-linux-gnu.so'
+import 'grp' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072aa4b60d0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/__pycache__/_os.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/_os.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/pathlib/__pycache__/_os.cpython-314.pyc'
+# extension module 'fcntl' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/fcntl.cpython-314-x86_64-linux-gnu.so'
+# extension module 'fcntl' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/fcntl.cpython-314-x86_64-linux-gnu.so'
+import 'fcntl' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072a9c7efd0>
+import 'pathlib._os' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf1a90>
+import 'pathlib' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa47ed50>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/copy.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/copy.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/copy.cpython-314.pyc'
+import 'copy' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf2390>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/simpledialog.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/simpledialog.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/simpledialog.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/messagebox.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/messagebox.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/messagebox.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/commondialog.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/commondialog.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/tkinter/__pycache__/commondialog.cpython-314.pyc'
+import 'tkinter.commondialog' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf2f90>
+import 'tkinter.messagebox' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf2870>
+import 'tkinter.simpledialog' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9cf2210>
+import 'turtle' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5c4dd0>
+# /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/maze.cpython-314.pyc matches /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/maze.py
+# code object from '/home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/maze.cpython-314.pyc'
+import 'lab03.maze' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa42c290>
+import 'lab03.maze_walker' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa549440>
+import 'lab03' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aad47710>
+# /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/__main__.cpython-314.pyc matches /home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__main__.py
+# code object from '/home/LibereCode/projects/code/python/edaa8x-labs/src/lab03/__pycache__/__main__.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/locale.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/locale.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/locale.cpython-314.pyc'
+import '_locale' # <class '_frozen_importlib.BuiltinImporter'>
+import 'locale' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa5c7ef0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/shutil.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/shutil.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/shutil.cpython-314.pyc'
+# extension module 'zlib' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/zlib.cpython-314-x86_64-linux-gnu.so'
+# extension module 'zlib' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/zlib.cpython-314-x86_64-linux-gnu.so'
+import 'zlib' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072a9c7fe10>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/bz2.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/bz2.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/bz2.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/__pycache__/__init__.cpython-314.pyc'
+import 'compression' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b85370>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/__pycache__/__init__.cpython-314.pyc'
+import 'compression._common' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b85310>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/__pycache__/_streams.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/_streams.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/_common/__pycache__/_streams.cpython-314.pyc'
+import 'compression._common._streams' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b853d0>
+# extension module '_bz2' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_bz2.cpython-314-x86_64-linux-gnu.so'
+# extension module '_bz2' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_bz2.cpython-314-x86_64-linux-gnu.so'
+import '_bz2' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072a9d11b50>
+import 'bz2' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b84b90>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/lzma.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lzma.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/lzma.cpython-314.pyc'
+# extension module '_lzma' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_lzma.cpython-314-x86_64-linux-gnu.so'
+# extension module '_lzma' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_lzma.cpython-314-x86_64-linux-gnu.so'
+import '_lzma' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072a9d4a7a0>
+import 'lzma' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b84d10>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/__pycache__/__init__.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/__init__.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/__pycache__/__init__.cpython-314.pyc'
+# extension module '_zstd' loaded from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_zstd.cpython-314-x86_64-linux-gnu.so'
+# extension module '_zstd' executed from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/lib-dynload/_zstd.cpython-314-x86_64-linux-gnu.so'
+import '_zstd' # <_frozen_importlib_external.ExtensionFileLoader object at 0x7072a9d4b570>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/__pycache__/_zstdfile.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/_zstdfile.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/compression/zstd/__pycache__/_zstdfile.cpython-314.pyc'
+import 'compression.zstd._zstdfile' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b86090>
+import 'compression.zstd' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b859d0>
+import 'shutil' # <_frozen_importlib_external.SourceFileLoader object at 0x7072aa50dcd0>
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_colorize.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/_colorize.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/_colorize.cpython-314.pyc'
+# /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/dataclasses.cpython-314.pyc matches /nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/dataclasses.py
+# code object from '/nix/store/x7fn7cgx0rq6bmnbhbwg7j4wp3ya8x7w-python3-3.14.6-env/lib/python3.14/__pycache__/dataclasses.cpython-314.pyc'
+import 'dataclasses' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b870b0>
+import '_colorize' # <_frozen_importlib_external.SourceFileLoader object at 0x7072a9b86bd0>
+Which maze you wanna run? [1-5]: # clear sys.path_importer_cache
+# clear sys.path_hooks
+# clear builtins._
+# clear sys.path
+# clear sys.argv
+# clear sys.ps1
+# clear sys.ps2
+# clear sys.last_exc
+# clear sys.last_type
+# clear sys.last_value
+# clear sys.last_traceback
+# clear sys.__interactivehook__
+# clear sys.meta_path
+# restore sys.stdin
+# restore sys.stdout
+# restore sys.stderr
+# cleanup[2] removing sys
+# cleanup[2] removing builtins
+# cleanup[2] removing _frozen_importlib
+# cleanup[2] removing _imp
+# cleanup[2] removing _thread
+# cleanup[2] removing _warnings
+# cleanup[2] removing _weakref
+# cleanup[2] removing _io
+# cleanup[2] removing marshal
+# cleanup[2] removing posix
+# cleanup[2] removing _frozen_importlib_external
+# cleanup[2] removing time
+# cleanup[2] removing zipimport
+# destroy zipimport
+# cleanup[2] removing _codecs
+# cleanup[2] removing codecs
+# cleanup[2] removing encodings.aliases
+# cleanup[2] removing encodings
+# cleanup[2] removing encodings.utf_8
+# cleanup[2] removing _signal
+# cleanup[2] removing __main__
+# destroy __main__
+# cleanup[2] removing _abc
+# cleanup[2] removing abc
+# cleanup[2] removing _stat
+# cleanup[2] removing stat
+# cleanup[2] removing _collections_abc
+# cleanup[2] removing errno
+# cleanup[2] removing genericpath
+# cleanup[2] removing posixpath
+# cleanup[2] removing os.path
+# cleanup[2] removing os
+# cleanup[2] removing _sitebuiltins
+# cleanup[2] removing encodings.utf_8_sig
+# cleanup[2] removing collections.abc
+# cleanup[2] removing itertools
+# cleanup[2] removing keyword
+# cleanup[2] removing _operator
+# cleanup[2] removing operator
+# cleanup[2] removing reprlib
+# destroy reprlib
+# cleanup[2] removing _collections
+# cleanup[2] removing collections
+# cleanup[2] removing _types
+# destroy _types
+# cleanup[2] removing types
+# cleanup[2] removing _functools
+# cleanup[2] removing functools
+# cleanup[2] removing contextlib
+# cleanup[2] removing _virtualenv
+# destroy _virtualenv
+# cleanup[2] removing sitecustomize
+# destroy sitecustomize
+# cleanup[2] removing site
+# destroy site
+# cleanup[2] removing importlib._bootstrap
+# cleanup[2] removing importlib._bootstrap_external
+# cleanup[2] removing importlib
+# cleanup[2] removing importlib.machinery
+# cleanup[2] removing importlib._abc
+# cleanup[2] removing importlib.util
+# cleanup[2] removing io
+# cleanup[2] removing runpy
+# destroy runpy
+# cleanup[2] removing enum
+# cleanup[2] removing _sre
+# cleanup[2] removing re._constants
+# cleanup[2] removing re._parser
+# cleanup[2] removing re._casefix
+# cleanup[2] removing re._compiler
+# cleanup[2] removing copyreg
+# cleanup[2] removing re
+# cleanup[2] removing gettext
+# destroy gettext
+# cleanup[2] removing argparse
+# cleanup[2] removing _tkinter
+# cleanup[2] removing tkinter.constants
+# cleanup[2] removing tkinter
+# cleanup[2] removing math
+# cleanup[2] removing _ast
+# destroy _ast
+# cleanup[2] removing ast
+# cleanup[2] removing annotationlib
+# cleanup[2] removing _opcode
+# cleanup[2] removing _opcode_metadata
+# destroy _opcode_metadata
+# cleanup[2] removing opcode
+# destroy opcode
+# cleanup[2] removing dis
+# cleanup[2] removing linecache
+# cleanup[2] removing token
+# cleanup[2] removing _tokenize
+# cleanup[2] removing tokenize
+# cleanup[2] removing _weakrefset
+# destroy _weakrefset
+# cleanup[2] removing weakref
+# destroy weakref
+# cleanup[2] removing inspect
+# cleanup[2] removing ntpath
+# cleanup[2] removing fnmatch
+# cleanup[2] removing glob
+# destroy glob
+# cleanup[2] removing pwd
+# cleanup[2] removing grp
+# cleanup[2] removing fcntl
+# cleanup[2] removing pathlib._os
+# cleanup[2] removing pathlib
+# destroy pathlib
+# cleanup[2] removing copy
+# cleanup[2] removing tkinter.commondialog
+# cleanup[2] removing tkinter.messagebox
+# cleanup[2] removing tkinter.simpledialog
+# cleanup[2] removing turtle
+# cleanup[2] removing lab03.maze
+# cleanup[2] removing lab03.maze_walker
+# destroy lab03.maze_walker
+# cleanup[2] removing lab03
+# destroy lab03
+# cleanup[2] removing _locale
+# cleanup[2] removing locale
+# destroy locale
+# cleanup[2] removing zlib
+# cleanup[2] removing compression
+# destroy compression
+# cleanup[2] removing compression._common
+# destroy compression._common
+# cleanup[2] removing compression._common._streams
+# cleanup[2] removing _bz2
+# cleanup[2] removing bz2
+# destroy bz2
+# cleanup[2] removing _lzma
+# cleanup[2] removing lzma
+# destroy lzma
+# cleanup[2] removing _zstd
+# cleanup[2] removing compression.zstd._zstdfile
+# cleanup[2] removing compression.zstd
+# destroy compression.zstd
+# cleanup[2] removing shutil
+# destroy shutil
+# cleanup[2] removing dataclasses
+# destroy dataclasses
+# cleanup[2] removing _colorize
+# destroy _colorize
+# destroy _signal
+# destroy _collections
+# destroy _abc
+# destroy _functools
+# destroy importlib.machinery
+# destroy importlib._abc
+# destroy importlib.util
+# destroy re._constants
+# destroy re._casefix
+# destroy re._compiler
+# destroy copyreg
+# destroy _sre
+# destroy re._parser
+# destroy time
+# destroy _opcode
+# destroy genericpath
+# destroy lab03.maze
+# destroy math
+# destroy tkinter
+# destroy zlib
+# destroy _bz2
+# destroy fnmatch
+# destroy _lzma
+# destroy _zstd
+# destroy compression.zstd._zstdfile
+# destroy compression._common._streams
+# destroy copy
+# destroy inspect
+# destroy keyword
+# destroy annotationlib
+# destroy _sitebuiltins
+# destroy stat
+# destroy errno
+# destroy contextlib
+# destroy argparse
+# destroy turtle
+# destroy tkinter.constants
+# destroy tkinter.commondialog
+# destroy tkinter.messagebox
+# destroy tkinter.simpledialog
+# destroy abc
+# destroy ast
+# destroy dis
+# destroy enum
+# destroy importlib
+# destroy linecache
+# destroy tokenize
+# destroy token
+# destroy types
+# destroy collections
+# destroy itertools
+# destroy re
+# destroy _tokenize
+# destroy io
+# destroy operator
+# destroy pwd
+# destroy grp
+# destroy pathlib._os
+# destroy _stat
+# destroy fcntl
+# destroy _operator
+# destroy encodings
+# destroy _collections_abc
+# destroy functools
+# destroy _locale
+# destroy os
+# destroy posixpath
+# destroy ntpath
+# cleanup[3] wiping _tkinter
+# cleanup[3] wiping importlib._bootstrap_external
+# cleanup[3] wiping importlib._bootstrap
+# destroy _frozen_importlib_external
+# cleanup[3] wiping encodings.utf_8_sig
+# cleanup[3] wiping encodings.utf_8
+# cleanup[3] wiping encodings.aliases
+# cleanup[3] wiping codecs
+# cleanup[3] wiping _codecs
+# cleanup[3] wiping posix
+# cleanup[3] wiping marshal
+# destroy marshal
+# cleanup[3] wiping _io
+# cleanup[3] wiping _weakref
+# destroy _weakref
+# cleanup[3] wiping _warnings
+# destroy _warnings
+# cleanup[3] wiping _thread
+# cleanup[3] wiping _imp
+# destroy _imp
+# cleanup[3] wiping _frozen_importlib
+# cleanup[3] wiping sys
+# cleanup[3] wiping builtins
+# destroy sys.monitoring
+# destroy sys._jit
+# destroy _thread
+# destroy _io
+# destroy posix
+# clear sys.meta_path
+# clear sys.modules
+# destroy _frozen_importlib
+# destroy _tkinter
+# destroy codecs
+# destroy sys
+# destroy encodings.aliases
+# destroy _codecs
+# destroy encodings.utf_8
+# destroy encodings.utf_8_sig
+# destroy builtins
+# clear sys.audit hooks
