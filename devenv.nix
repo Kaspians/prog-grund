@@ -14,19 +14,33 @@
   packages = with pkgs; [ git ];
 
   # https://devenv.sh/languages/
-  languages.python = {
-    enable = true;
-    package = pkgs.python3.withPackages (ps: [
-      # ps.numpy
-      ps.tkinter
-    ]);
-    venv.enable = true;
-    uv = {
+  languages = {
+    python = {
       enable = true;
-      sync = {
+      package = pkgs.python3.withPackages (ps: [
+        # ps.numpy
+        ps.tkinter
+      ]);
+      venv.enable = true;
+      uv = {
         enable = true;
-        allGroups = true;
+        sync = {
+          enable = true;
+          allGroups = true;
+        };
       };
+    };
+    rust = {
+      enable = true;
+      components = [
+        "rustc"
+        "cargo"
+        "rustfmt"
+        "rust-analyzer"
+
+        "clippy"
+        # "miri"
+      ];
     };
   };
 
