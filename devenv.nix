@@ -11,7 +11,29 @@
   env.GREET = "devenv";
 
   # https://devenv.sh/packages/
-  packages = with pkgs; [ git ];
+  packages = with pkgs; [
+    git
+
+    ## NOTE I think having them in $LD_LIBRARY_PATH is enough ?
+    # ## for eframe/egui
+    # clang llvmPackages.libclang
+    # gtk3 libGL openssl
+    # libxkbcommon wayland
+    # libxcb libxcursor libxi libxrandr
+  ];
+
+  ## for eframe/egui
+  env.LD_LIBRARY_PATH = lib.makeLibraryPath (
+    with pkgs;
+    [
+      gtk3
+      wayland
+      libxkbcommon
+      libGL
+      openssl
+      libxcb
+    ]
+  );
 
   # https://devenv.sh/languages/
   languages = {

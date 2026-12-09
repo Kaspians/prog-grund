@@ -6,4 +6,4 @@ Now uses correct user.name/email (yippi)
 
 ## TODO
 
-- If I want to add Moodle and/or pylabs, edit the `.gitignore`
+- [ ] Try using **rust as a backend** also, where I use compiled rust in python.

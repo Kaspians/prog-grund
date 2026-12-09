@@ -8,3 +8,4 @@ pub mod lab07;
 pub mod lab08;
 pub mod lab09;
 pub mod lab10;
+pub mod shared;
