@@ -37,6 +37,7 @@ impl Vec2Bridge for Vec2 {
     }
 }
 
+#[derive(Clone, Copy, Debug)]
 pub enum Shape {
     Arrow,
     Blank,
@@ -57,6 +58,7 @@ type Rgb = (u8, u8, u8);
 type Pixels = f32;
 type Degrees = f32;
 
+#[derive(Clone, Debug)]
 pub struct Config {
     pub app_name: String,
     pub drawing: bool,
@@ -100,33 +102,26 @@ impl Default for Config {
 /// Was the Daddy of _RawTurtle_, but took their kids, then it
 /// was the Daddy of _TPen_ and _TNavigator_,
 /// then **IT CONSUMED THEM**
+#[derive(Debug)]
 pub struct Turtle {
-    pub drawing: bool,
-    pub fillcolor: Rgb,
-    pub orient: Vec2,
-    pub pen_down: bool,
-    pub pencolor: Rgb,
+    pub cfg: Config,
     pub position: Vec2,
-    pub rotation: Degrees,
+    pub pen_down: bool,
+    pub orient: Vec2,
+    pub pencolor: Rgb,
+    pub fillcolor: Rgb,
     pub segments: Vec<[egui::Pos2; 2]>,
-    pub shape: Shape,
-    pub size: Pixels,
-    pub shown: bool,
 }
 impl Turtle {
-    pub fn new(cfg: Config) -> Self {
+    pub fn new(cfg: &Config) -> Self {
         Self {
-            drawing: cfg.drawing,
-            fillcolor: cfg.fillcolor,
-            orient: cfg.orient,
-            pen_down: cfg.pen_down,
-            pencolor: cfg.pencolor,
+            cfg: cfg.clone(),
             position: cfg.position,
-            rotation: cfg.rotation,
+            pen_down: cfg.pen_down,
+            orient: cfg.orient,
+            pencolor: cfg.pencolor,
+            fillcolor: cfg.fillcolor,
             segments: Vec::new(),
-            shape: cfg.shape,
-            size: cfg.size,
-            shown: cfg.shown,
         }
     }
     /// By using `self.orient` as a **unit-circle**, move in that direction times `distance`.
@@ -170,86 +165,109 @@ impl Turtle {
 }
 
 pub struct TurtleApp {
-    pub count: u64,
+    pub cfg: Config,
+    pub closures: Vec<(Box<dyn Fn(&mut Turtle, &mut usize) -> bool>, usize)>,
+    pub count: usize,
     pub running: bool,
-    pub size: Vec2,
-    pub step_time: u64,
     pub turtles: Vec<Turtle>,
 }
 impl eframe::App for TurtleApp {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
-        ui.set_max_size(self.size.as_egui_vec2());
+        ui.set_max_size(self.cfg.screen_size.as_egui_vec2());
 
         egui::CentralPanel::default().show(ui, |ui| {
-            for turt in &self.turtles {
-                ui.painter().arrow(
-                    turt.position.as_egui_pos2(),
-                    (turt.orient * 30.0).as_egui_vec2(),
-                    //egui::Color32::from_rgb(turt.fillcolor.0, turt.fillcolor.1, turt.fillcolor.2),
-                    egui::Stroke::new(
-                        10.0,
-                        egui::Color32::from_rgb(
-                            turt.fillcolor.0,
-                            turt.fillcolor.1,
-                            turt.fillcolor.2,
-                        ),
-                    ),
-                );
-                for seg in &turt.segments {
-                    ui.painter().line_segment(
-                        *seg,
-                        egui::Stroke {
-                            width: 8.0,
-                            color: egui::Color32::from_rgb(
-                                turt.pencolor.0,
-                                turt.pencolor.1,
-                                turt.pencolor.2,
-                            ),
-                        },
-                    );
-                }
-            }
-
-            if self.running {
-                for turt in &mut self.turtles {
-                    // self.turtle_step(turt);
-                    turt.turtle_step(self.count);
-                }
-                self.count += 1;
-                ui.ctx()
-                    .request_repaint_after(Duration::from_millis(self.step_time));
-            }
-            if self.count > 100 {
-                self.running = false;
-                exit(0)
-            }
+            self.run_mainloop(ui);
         });
     }
 }
 impl TurtleApp {
-    fn new(cfg: Config, _cc: &eframe::CreationContext<'_>) -> Self {
+    // fn new(cfg: Config, _cc: &eframe::CreationContext<'_>) -> Self {
+    pub fn new(cfg: &Config) -> Self {
         Self {
+            cfg: cfg.clone(),
+            closures: Vec::new(),
             count: 0,
             running: true,
-            size: cfg.screen_size,
-            step_time: cfg.step_delay,
-            turtles: vec![Turtle::new(Config {
-                position: Vec2(100.0, 100.0),
-                ..Config::default()
-            })],
+            turtles: Vec::new(),
         }
     }
 
-    pub fn run(cfg: Config) -> eframe::Result {
+    /// Will return the index of the new `Turtle` of `self.turtles`
+    pub fn new_turtle(&mut self, cfg: &Config) -> usize {
+        let turt = Turtle::new(cfg);
+        let len = self.turtles.len();
+        self.turtles.push(turt);
+        len
+    }
+
+    pub fn push<F>(&mut self, closure: F, turtle_index: &usize)
+    where
+        F: for<'a> Fn(&'a mut Turtle, &mut usize) -> bool + 'static,
+    {
+        self.closures
+            .push((Box::new(closure), turtle_index.clone()))
+    }
+
+    fn run_mainloop(&mut self, ui: &mut egui::Ui) {
+        self.redraw_turtles(ui);
+
+        if self.running {
+            // for turt in &mut self.turtles {
+            //     // self.turtle_step(turt);
+            //     turt.turtle_step(self.count);
+            // }
+            for (f, turtles_index) in &mut self.closures {
+                if !f(&mut self.turtles[turtles_index.clone()], &mut self.count) {
+                    self.running = false;
+                }
+            }
+            // println!("count:{}", self.count);
+            ui.ctx()
+                .request_repaint_after(Duration::from_millis(self.cfg.step_delay));
+        }
+        if !self.running {
+            std::process::exit(0)
+        }
+    }
+
+    fn redraw_turtles(&self, ui: &mut egui::Ui) {
+        for turt in &self.turtles {
+            ui.painter().arrow(
+                turt.position.as_egui_pos2(),
+                (turt.orient * 30.0).as_egui_vec2(),
+                //egui::Color32::from_rgb(turt.fillcolor.0, turt.fillcolor.1, turt.fillcolor.2),
+                egui::Stroke::new(
+                    10.0,
+                    egui::Color32::from_rgb(turt.fillcolor.0, turt.fillcolor.1, turt.fillcolor.2),
+                ),
+            );
+            for seg in &turt.segments {
+                ui.painter().line_segment(
+                    *seg,
+                    egui::Stroke {
+                        width: 8.0,
+                        color: egui::Color32::from_rgb(
+                            turt.pencolor.0,
+                            turt.pencolor.1,
+                            turt.pencolor.2,
+                        ),
+                    },
+                );
+            }
+        }
+    }
+
+    pub fn run(turtle_app: TurtleApp) -> eframe::Result {
         let options = eframe::NativeOptions {
             viewport: egui::ViewportBuilder::default().with_inner_size([700.0, 600.0]),
             ..Default::default()
         };
 
         eframe::run_native(
-            &cfg.app_name,
+            &turtle_app.cfg.app_name.clone(),
             options,
-            Box::new(|cc| Ok(Box::new(TurtleApp::new(Config::default(), cc)))),
+            // Box::new(|cc| Ok(Box::new(TurtleApp::new(Config::default(), cc)))),
+            Box::new(|_cc| Ok(Box::new(turtle_app))),
         )
     }
 }
