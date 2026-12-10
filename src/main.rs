@@ -11,7 +11,5 @@ fn main() {
     // 😢
 
     // === lab 04 ===
-    let dict =
-        edaa8x_labs::lab04::file_reader::read_from_file("src/lab04/temperatur_data.csv", 0, 0);
-    println!("dict: {dict:?}");
+    edaa8x_labs::lab04::weather_report::run().unwrap();
 }

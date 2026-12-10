@@ -1,14 +1,11 @@
-#!/usr/bin/python3
-
-
 #########
 ### 8 ###
 #########
 
 
-def calculate_avg_temp(l):
-    sm = 0
-    n = 0
+def calculate_avg_temp(l: list[float]) -> float:
+    sm: float = 0.0
+    n: float = 0.0
     for i in l:
         sm += i
         n += 1
@@ -22,9 +19,12 @@ def calculate_avg_temp(l):
 ##########
 
 
-def when_is_spring(temp_list):
-    c = 0  # dagar i sträck counter
-    n = 45  # dag n
+def when_is_spring(temp_list: list[float] | list[int]) -> int:
+    """
+    What the fuck was I doing? These should return `int` (accoring to <./spring_test.py>)
+    """
+    c: int = 0  # dagar i sträck counter
+    n: int = 45  # dag n
     # print(temp_list)  # TEST: print data listen
     while c < 7:
         if temp_list[n] > 0.0:
@@ -36,6 +36,7 @@ def when_is_spring(temp_list):
     mon31 = [0, 2, 4, 6, 7, 9, 11]
     mon30 = [3, 5, 8, 10]
     months = list(range(12))
+    # What the fuck? Just write teh months manually
     for i in months:
         if i in mon31:
             months[i] = 31

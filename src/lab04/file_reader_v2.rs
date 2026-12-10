@@ -1,44 +1,28 @@
-//! Works how original `./file_reader.py` did
+//! Optimized version of `./file_reader.py`, with the same output.
 //!
-//! > **WARN Slow**
+//! > **NOTE** Did not really make it faster...
 
-use std::{collections::HashMap, fs::read_to_string};
-
-type Hm = HashMap<String, String>;
+use std::fs::read_to_string;
 
 /// Why the fuck would you create a dict/hashmap on each line?
-pub fn read_csv(file_content: &str, header_line: bool, delimiter: char) -> Result<Vec<Hm>, String> {
-    let mut dicts: Vec<HashMap<String, String>> = Vec::new();
+pub fn read_csv(
+    file_content: &str,
+    header_line: bool,
+    delimiter: char,
+) -> Result<Vec<Vec<&str>>, String> {
+    let mut csv_lines: Vec<Vec<&str>> = Vec::new();
     // let delimiters = &[',', ';', '|'][..];
     let mut lines = file_content.lines();
-    let first_line = match lines.next() {
-        None => return Err("Empty csv file".to_string()),
-        Some(l) => l,
-    };
-    let keys: Vec<String> = if header_line {
-        let header_keys: Vec<_> = first_line.split(delimiter).map(str::to_string).collect();
-        if header_keys[0].as_str() == first_line {
-            return Err("Csv file had no/bad delimiter".to_string());
-        }
-        header_keys
-    } else {
-        let mut i_keys: Vec<String> = Vec::new();
-        let mut hm: Hm = HashMap::new();
-        for (k, v) in first_line.split(delimiter).enumerate() {
-            i_keys.push(v.to_string());
-            hm.insert(k.to_string(), v.to_string());
-        }
-        dicts.push(hm);
-        i_keys
-    };
-    for line in lines {
-        let mut hm: Hm = HashMap::new();
-        for (i, v) in line.split(delimiter).enumerate() {
-            hm.insert(keys[i].to_string(), v.to_string());
-        }
-        dicts.push(hm);
+    if header_line {
+        match lines.next() {
+            None => return Err("Empty csv file".to_string()),
+            Some(_l) => {}
+        };
     }
-    Ok(dicts)
+    for line in lines {
+        csv_lines.push(line.split(delimiter).collect());
+    }
+    Ok(csv_lines)
 }
 
 pub struct Date {
@@ -93,15 +77,8 @@ pub fn read_from_file(filename: &str, month: u8, day: u8) -> Vec<f32> {
 
         if day > 0 {
             day -= 1;
-        } else if month == 0
-            || Date::date_from_iso(line.get("date").unwrap_or(&String::new())).month == month
-        {
-            result_list.push(
-                line.get("temp")
-                    .unwrap_or(&String::new())
-                    .parse()
-                    .unwrap_or_default(),
-            )
+        } else if month == 0 || Date::date_from_iso(line.get(0).unwrap_or(&"")).month == month {
+            result_list.push(line.get(1).unwrap_or(&"").parse().unwrap_or_default())
         }
     }
     result_list

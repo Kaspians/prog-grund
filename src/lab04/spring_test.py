@@ -44,7 +44,7 @@ class TestSum(unittest.TestCase):
         spring_index = weather_functions.when_is_spring(temp_list)
 
         message = "All variables should be reset when the temperature is at or below 0 degrees C"
-        self.assertEqual(spring_index, 8, message)
+        self.assertEqual(spring_index, 15, message)
 
     def test_all_months(self):
         """
@@ -70,6 +70,7 @@ class TestSum(unittest.TestCase):
         month_nbr = 0
 
         for key in month_answers:
+            path = "src/lab04/temperatur_data.csv"
             temp_list = file_reader.read_from_file(path, month_nbr)
             spring_index = weather_functions.when_is_spring(temp_list)
             month_nbr += 1

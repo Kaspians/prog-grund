@@ -131,7 +131,7 @@ temp_list = file_reader.read_from_file(file_path, 2)
 print("\n16")
 
 
-def run() -> None:
+def run():
     print(
         "Vad vill du göra? Tryck",
         "1 för medeltemperatur",
