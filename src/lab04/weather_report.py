@@ -1,3 +1,4 @@
+from sys import exit
 from pathlib import Path
 
 from . import file_reader
@@ -12,7 +13,7 @@ from .weather_functions import when_is_spring as wis
 
 # The file name is actually 'temperatur_data.csv' but added some extra path-stuff here
 # to make sure that it will be found by everyone
-file_path = Path(__file__).parent / "temperatur_data.csv"
+file_path = (Path(__file__).parent / "temperatur_data.csv").__str__()
 
 # read month 2 temperatures from data.csv
 temp_list = file_reader.read_from_file(file_path, 2)
