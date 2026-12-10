@@ -5,7 +5,7 @@ fn main() {
     // edaa8x_labs::lab01::run();
 
     // === lab 02 ===
-    // edaa8x_labs::lab02::run_turtle().unwrap();
+    // TODO Use my external crate
 
     // === lab 03 ===
     // 😢
