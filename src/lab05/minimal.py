@@ -29,7 +29,7 @@ def main():
     print_items(EUREKAS)
 
     # debug_tf = input("Print debug? (empty=False) ")  # True/False to show DEBUG
-    if True:  # HACK: hardcoded
+    if True:  # HACK hardcoded
         print("""
 ##################
 ## EUREKA DEBUG ##

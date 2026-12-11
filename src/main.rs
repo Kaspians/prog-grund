@@ -11,5 +11,8 @@ fn main() {
     // 😢
 
     // === lab 04 ===
-    edaa8x_labs::lab04::weather_report::run().unwrap();
+    // edaa8x_labs::lab04::weather_report::run().unwrap();
+
+    // === lab 05 ===
+    edaa8x_labs::lab05::eureka::run().unwrap();
 }
